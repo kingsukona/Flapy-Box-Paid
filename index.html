@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Flap Box - Pay to Play</title>
+<style>
+  body { font-family: Arial; text-align: center; padding: 50px; }
+  input, button { padding: 10px; font-size: 16px; margin: 10px; }
+</style>
+</head>
+<body>
+<h1>Flap Box - Pay to Play</h1>
+<p>Send Rs.10 via EasyPaisa to <strong>03184624224</strong></p>
+<p>After payment, upload screenshot / transaction ID below:</p>
+
+<form id="paymentForm">
+  <input type="text" id="txnID" placeholder="Transaction ID / Screenshot link" required><br>
+  <button type="submit">Submit</button>
+</form>
+
+<p id="message"></p>
+
+<script>
+document.getElementById('paymentForm').addEventListener('submit', function(e){
+  e.preventDefault();
+  document.getElementById('message').innerText = 
+  "Thank you! We will verify your payment and send the game link via WhatsApp/Email.";
+});
+</script>
+</body>
+</html>
+Play Flap Box! 🔥
+Pay Rs.10 via EasyPaisa 03184624224
+Upload screenshot on the page to get the game link
+[Your Payment Page URL]
